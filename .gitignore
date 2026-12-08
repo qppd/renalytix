@@ -1,0 +1,26 @@
+# Build / editor
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# Build output (PlatformIO / arduino-cli / ESP-IDF)
+.pio/
+build/
+*.elf
+*.bin
+*.hex
+out/
+firmware/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / local config
+*.key
+*.pem
+.env
+config.local.h
