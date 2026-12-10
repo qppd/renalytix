@@ -35,6 +35,7 @@ renalytix/
 │   ├── TROUBLESHOOTING.md
 │   ├── OPTICAL_CALIBRATION.md
 │   ├── UACR_ALGORITHM.md
+│   ├── UI_DESIGN.md
 │   └── SYSTEM_INTEGRATION.md
 ├── src/esp/
 │   ├── renalytix_config.h       # shared pin / config map
@@ -51,10 +52,15 @@ renalytix/
 │   ├── 11_power_supply_test/11_power_supply_test.ino
 │   ├── 12_i2c_scanner/12_i2c_scanner.ino
 │   ├── 13_spi_diagnostic/13_spi_diagnostic.ino
+│   ├── RenalytixScreen/          # phase-10 touchscreen UI shell (HMI only)
+│   │   ├── RenalytixScreen.ino
+│   │   └── README.md
 │   └── integrated/
 │       ├── renalytix_main/renalytix_main.ino   # integrated sketch (scaffold)
 │       ├── include/                             # shared headers (phases 7–13)
 │       └── lib/                                 # private helper libs
+├── tools/
+│   └── calibrate_touch.py       # GT911 touch calibration over serial
 └── README.md                    # this file
 ```
 
